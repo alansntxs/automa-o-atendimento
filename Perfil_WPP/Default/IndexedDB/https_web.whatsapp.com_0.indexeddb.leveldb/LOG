@@ -1,0 +1,69 @@
+2026/04/16-21:15:10.460 51c4 Reusing MANIFEST C:\Users\alann\atendimento-automacao\Perfil_WPP\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/16-21:15:10.463 51c4 Recovering log #2586
+2026/04/16-21:15:10.467 51c4 Reusing old log C:\Users\alann\atendimento-automacao\Perfil_WPP\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/002586.log 
+2026/04/16-21:15:11.979 45a4 Moved #2588 to level-2 338393 bytes OK: files[ 0 2 58 15 0 0 0 ]
+2026/04/16-21:15:12.667 45a4 Compacting 1@2 + 3@3 files
+2026/04/16-21:15:12.843 45a4 Generated table #2597@2: 86799 keys, 2237396 bytes
+2026/04/16-21:15:12.979 45a4 Generated table #2598@2: 80347 keys, 2307420 bytes
+2026/04/16-21:15:13.126 45a4 Generated table #2599@2: 141297 keys, 2250793 bytes
+2026/04/16-21:15:13.126 45a4 Compacted 1@2 + 3@3 files => 6795609 bytes
+2026/04/16-21:15:13.128 45a4 compacted to: files[ 0 2 57 15 0 0 0 ]
+2026/04/16-21:15:13.129 45a4 Delete type=2 #2567
+2026/04/16-21:15:13.130 45a4 Delete type=2 #2568
+2026/04/16-21:15:13.130 45a4 Delete type=2 #2569
+2026/04/16-21:15:13.130 45a4 Delete type=2 #2588
+2026/04/16-21:15:17.121 45a4 Compacting 1@1 + 12@2 files
+2026/04/16-21:15:17.212 45a4 Generated table #2600@1: 3016 keys, 2154175 bytes
+2026/04/16-21:15:17.256 45a4 Generated table #2601@1: 2722 keys, 2153027 bytes
+2026/04/16-21:15:17.353 45a4 Generated table #2602@1: 3437 keys, 2156403 bytes
+2026/04/16-21:15:17.389 45a4 Generated table #2603@1: 3231 keys, 2157275 bytes
+2026/04/16-21:15:17.435 45a4 Generated table #2604@1: 3672 keys, 2156360 bytes
+2026/04/16-21:15:17.501 45a4 Generated table #2605@1: 3075 keys, 2154935 bytes
+2026/04/16-21:15:17.548 45a4 Generated table #2606@1: 3005 keys, 2154494 bytes
+2026/04/16-21:15:17.578 45a4 Generated table #2607@1: 3175 keys, 2156273 bytes
+2026/04/16-21:15:17.663 45a4 Generated table #2608@1: 39609 keys, 2214699 bytes
+2026/04/16-21:15:17.740 45a4 Generated table #2609@1: 49708 keys, 2214260 bytes
+2026/04/16-21:15:17.744 45a4 Generated table #2610@1: 623 keys, 30273 bytes
+2026/04/16-21:15:17.744 45a4 Compacted 1@1 + 12@2 files => 21702174 bytes
+2026/04/16-21:15:17.746 45a4 compacted to: files[ 0 1 56 15 0 0 0 ]
+2026/04/16-21:15:18.927 45a4 Compacting 1@1 + 13@2 files
+2026/04/16-21:15:19.007 45a4 Generated table #2611@1: 30795 keys, 2262711 bytes
+2026/04/16-21:15:19.113 45a4 Generated table #2612@1: 32695 keys, 2255512 bytes
+2026/04/16-21:15:19.236 45a4 Generated table #2613@1: 25426 keys, 2270760 bytes
+2026/04/16-21:15:19.322 45a4 Generated table #2614@1: 24961 keys, 2268927 bytes
+2026/04/16-21:15:19.406 45a4 Generated table #2615@1: 30940 keys, 2258201 bytes
+2026/04/16-21:15:19.498 45a4 Generated table #2616@1: 32572 keys, 2252425 bytes
+2026/04/16-21:15:19.582 45a4 Generated table #2617@1: 30060 keys, 2256616 bytes
+2026/04/16-21:15:19.648 45a4 Generated table #2618@1: 29301 keys, 2258994 bytes
+2026/04/16-21:15:19.728 45a4 Generated table #2619@1: 28287 keys, 2260055 bytes
+2026/04/16-21:15:19.801 45a4 Generated table #2620@1: 24885 keys, 2264902 bytes
+2026/04/16-21:15:19.805 45a4 Generated table #2621@1: 602 keys, 116654 bytes
+2026/04/16-21:15:19.805 45a4 Compacted 1@1 + 13@2 files => 22725757 bytes
+2026/04/16-21:15:19.807 45a4 compacted to: files[ 0 0 54 15 0 0 0 ]
+2026/04/16-21:15:19.808 45a4 Delete type=2 #2412
+2026/04/16-21:15:19.808 45a4 Delete type=2 #2413
+2026/04/16-21:15:19.808 45a4 Delete type=2 #2414
+2026/04/16-21:15:19.808 45a4 Delete type=2 #2415
+2026/04/16-21:15:19.808 45a4 Delete type=2 #2448
+2026/04/16-21:15:19.808 45a4 Delete type=2 #2480
+2026/04/16-21:15:19.808 45a4 Delete type=2 #2499
+2026/04/16-21:15:19.808 45a4 Delete type=2 #2509
+2026/04/16-21:15:19.808 45a4 Delete type=2 #2520
+2026/04/16-21:15:19.808 45a4 Delete type=2 #2525
+2026/04/16-21:15:19.809 45a4 Delete type=2 #2526
+2026/04/16-21:15:19.809 45a4 Delete type=2 #2527
+2026/04/16-21:15:19.809 45a4 Delete type=2 #2528
+2026/04/16-21:15:19.809 45a4 Delete type=2 #2552
+2026/04/16-21:15:19.809 45a4 Delete type=2 #2557
+2026/04/16-21:15:19.809 45a4 Delete type=2 #2558
+2026/04/16-21:15:19.809 45a4 Delete type=2 #2561
+2026/04/16-21:15:19.809 45a4 Delete type=2 #2562
+2026/04/16-21:15:19.809 45a4 Delete type=2 #2563
+2026/04/16-21:15:19.809 45a4 Delete type=2 #2564
+2026/04/16-21:15:19.810 45a4 Delete type=2 #2565
+2026/04/16-21:15:19.810 45a4 Delete type=2 #2566
+2026/04/16-21:15:19.810 45a4 Delete type=2 #2583
+2026/04/16-21:15:19.810 45a4 Delete type=2 #2584
+2026/04/16-21:15:19.810 45a4 Delete type=2 #2585
+2026/04/16-21:15:19.810 45a4 Delete type=2 #2589
+2026/04/16-21:15:19.810 45a4 Delete type=2 #2590

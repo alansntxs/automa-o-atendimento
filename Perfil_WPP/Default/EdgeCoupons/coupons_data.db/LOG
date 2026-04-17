@@ -1,0 +1,6 @@
+2026/04/16-21:15:16.150 4e3c Reusing MANIFEST C:\Users\alann\atendimento-automacao\Perfil_WPP\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/04/16-21:15:16.152 4e3c Recovering log #75
+2026/04/16-21:15:16.152 4e3c Reusing old log C:\Users\alann\atendimento-automacao\Perfil_WPP\Default\EdgeCoupons/coupons_data.db/000075.log 
+2026/04/16-21:15:16.240 45a4 Level-0 table #79: started
+2026/04/16-21:15:16.247 45a4 Level-0 table #79: 682208 bytes OK
+2026/04/16-21:15:16.249 45a4 Delete type=0 #75
